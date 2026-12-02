@@ -4,9 +4,9 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
-## [2.1.0] - 20-11-2026
+## [2.1.0] - 02-12-2026
 ### Added
-- Optional `showOn` list per badge in `badgeMap` to show a badge only on the pdp, in sliders or in lists
+- Optional `showOn` per badge in `badgeMap` (a list or a single area) to show a badge only on the pdp, in sliders or in lists
 
 ### Changed
 - Badges in the top left corner are placed below the discount badge of the theme when it is shown. While they are placed there, `top`, `marginTop` and `alignItems` from `badgeContainerStyling*` are not applied and `left` counts from the container of the discount badge
