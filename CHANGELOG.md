@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [2.1.1] - 16-12-2026
+### Fixed
+- Badges are no longer shown on the gallery thumbnails of the pdp, and the thumbnails keep their normal size
+
 ## [2.1.0] - 02-12-2026
 ### Added
 - Optional `showOn` per badge in `badgeMap` (a list or a single area) to show a badge only on the pdp, in sliders or in lists
