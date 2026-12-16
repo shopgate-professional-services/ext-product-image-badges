@@ -7,6 +7,9 @@ import useAreaBadges from '../../hooks/useAreaBadges';
 const useStyles = makeStyles()(() => ({
   root: {
     position: 'relative',
+    '.theme__product__media-thumbnails &': {
+      display: 'contents',
+    },
   },
 }));
 

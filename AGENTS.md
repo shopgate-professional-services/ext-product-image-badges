@@ -116,6 +116,10 @@ Future AI coding assistants and developers should check this Knowledge Base when
 - The container uses `column-reverse`: the first entry of `badgeMap` is displayed at the bottom.
 - `badgeDisplayCount` is applied after the `showOn` filter.
 - When a product has `additionalProperties`, `hasTriggerProp` does not check `properties`.
+- The gallery thumbnails of the pdp (PWA 7.35+) render the same portal with the same product list
+  type as the main image. They are recognized only by the theme class
+  `theme__product__media-thumbnails`: inside it `components/Badge` is hidden and the wrapper of
+  `ComponentProductImage` stays out of the layout.
 - `badgeStyling*` only applies to image badges. Text badges use only their own `style`.
 
 ## Editing Guidelines for AI Agents

@@ -18,6 +18,9 @@ const useStyles = makeStyles()(() => ({
     display: 'flex',
     position: 'absolute',
     flexDirection: 'column-reverse',
+    '.theme__product__media-thumbnails &': {
+      display: 'none',
+    },
   },
   topLeftContainer: {
     alignItems: 'start',
