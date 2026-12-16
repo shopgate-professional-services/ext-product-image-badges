@@ -62,6 +62,30 @@ describe('Badge portals', () => {
     expect(screen.getByAltText('New').parentElement.className).toMatch(/stackedContainer/);
   });
 
+  it('should hide the badges in the gallery thumbnails', () => {
+    mockAreaBadges = {
+      area: 'pdp',
+      badges,
+      position: 'topLeft',
+      stackBelowDiscount: false,
+    };
+
+    render((
+      <>
+        <ComponentProductImage><span>main image</span></ComponentProductImage>
+        <div className="theme__product__media-thumbnails">
+          <ComponentProductImage><span>thumbnail</span></ComponentProductImage>
+        </div>
+      </>
+    ));
+
+    const [mainBadge, thumbnailBadge] = screen.getAllByAltText('New');
+
+    expect(mainBadge).toBeVisible();
+    expect(thumbnailBadge).not.toBeVisible();
+    expect(screen.getByText('thumbnail')).toBeVisible();
+  });
+
   it('should render only the image without badges', () => {
     mockAreaBadges = {
       area: 'lists',
